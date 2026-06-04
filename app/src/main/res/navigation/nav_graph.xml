@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/modulesListFragment">
+
+    <fragment
+        android:id="@+id/modulesListFragment"
+        android:name="com.example.equipmentcatalog.presentation.ui.modules.ModulesListFragment"
+        android:label="Каталог оборудования"
+        tools:layout="@layout/fragment_modules_list">
+
+        <action
+            android:id="@+id/action_modulesListFragment_to_moduleDetailFragment"
+            app:destination="@id/moduleDetailFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/moduleDetailFragment"
+        android:name="com.example.equipmentcatalog.presentation.ui.details.ModuleDetailFragment"
+        android:label="Детали модуля"
+        tools:layout="@layout/fragment_module_detail">
+
+        <argument
+            android:name="moduleId"
+            app:argType="integer" />
+
+    </fragment>
+
+</navigation>

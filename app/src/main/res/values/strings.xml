@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Equipment Catalog</string>
+    <string name="loading">Загрузка данных</string>
+    <string name="error_loading_data">Ошибка загрузки данных</string>
+    <string name="module_details_content">Детальная информация о модуле</string>
+
+    <string name="app_name_auth">СибНИА НИО-9</string>
+    <string name="login_hint">Логин</string>
+    <string name="password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="skip_auth">Пропустить</string>
+
+    <!-- Кнопки -->
+    <string name="retry">Повторить</string>
+
+    <!-- Карточки -->
+    <string name="module_basic_info_card">Основная информация о модуле</string>
+    <string name="description_card">Описание модуля</string>
+    <string name="website_card">Ссылка на сайт производителя</string>
+    <string name="verifications_history_card">История поверок модуля</string>
+
+    <!-- Заголовки и метки -->
+    <string name="module_name_label">Название модуля</string>
+    <string name="serial_number_label">Серийный номер</string>
+    <string name="factory_number_label">Заводской номер</string>
+    <string name="manufacturer_label">Производитель</string>
+    <string name="type_label">Тип</string>
+    <string name="group_label">Группа</string>
+    <string name="manufacturing_date_label">Дата производства</string>
+    <string name="verification_date_label">Дата поверки</string>
+    <string name="description_label">Описание</string>
+    <string name="website_link_label">Ссылка на сайт производителя</string>
+    <string name="verifications_history_label">История поверок</string>
+    <string name="verifications_count_label">Количество записей о поверках</string>
+    <string name="verifications_list_label">Список поверок</string>
+    <string name="no_verifications_message">Нет данных о поверках</string>
+
+    <!-- Placeholder тексты -->
+    <string name="module_name_placeholder">Название модуля</string>
+    <string name="serial_number_placeholder">Серийный номер не указан</string>
+    <string name="factory_number_placeholder">Заводской номер не указан</string>
+    <string name="manufacturer_placeholder">Производитель не указан</string>
+    <string name="type_placeholder">Тип не указан</string>
+    <string name="group_placeholder">Группа не указана</string>
+    <string name="manufacturing_date_placeholder">Дата производства не указана</string>
+    <string name="verification_date_placeholder">Дата поверки не указана</string>
+    <string name="description_placeholder">Описание отсутствует</string>
+    <string name="website_link_placeholder">Ссылка не указана</string>
+    <string name="verifications_count_placeholder">Записей: 0</string>
+    <string name="verifications_list_placeholder">Нет данных о поверках</string>
+
+    <!-- Дополнительные строки для формы (с двоеточиями) -->
+    <string name="serial_number_label_with_colon">Серийный номер:</string>
+    <string name="factory_number_label_with_colon">Заводской номер:</string>
+    <string name="manufacturer_label_with_colon">Производитель:</string>
+    <string name="type_label_with_colon">Тип:</string>
+    <string name="group_label_with_colon">Группа:</string>
+    <string name="manufacturing_date_label_with_colon">Дата производства:</string>
+    <string name="verification_date_label_with_colon">Дата поверки:</string>
+
+    <!-- Общие значения -->
+    <string name="not_specified">Не указано</string>
+    <string name="not_available">Недоступно</string>
+    <string name="no_data">Нет данных</string>
+
+    <!-- Значения по умолчанию -->
+    <string name="module_name_default">Название модуля</string>
+    <string name="description_default">Описание отсутствует</string>
+    <string name="website_link_default">Ссылка не указана</string>
+
+    <!-- Сообщения для скринридеров -->
+    <string name="content_description_loading">Загрузка данных модуля</string>
+    <string name="content_description_error">Ошибка загрузки данных модуля</string>
+    <string name="content_description_retry_button">Повторить загрузку данных</string>
+    <string name="content_description_module_details">Детальная информация о модуле оборудования</string>
+    <string name="content_description_module_name">Название модуля</string>
+    <string name="content_description_serial_number">Значение серийного номера</string>
+    <string name="content_description_factory_number">Значение заводского номера</string>
+    <string name="content_description_manufacturer">Название производителя</string>
+    <string name="content_description_type">Тип модуля</string>
+    <string name="content_description_group">Группа оборудования</string>
+    <string name="content_description_manufacturing_date">Дата производства</string>
+    <string name="content_description_verification_date">Дата поверки</string>
+    <string name="content_description_description">Описание модуля</string>
+    <string name="content_description_website_link">Ссылка на сайт производителя</string>
+
+    <!-- Форматы -->
+    <string name="verifications_count_format">Записей: %d</string>
+
+</resources>

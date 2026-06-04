@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- Иконка поиска - всегда видна -->
+    <item
+        android:id="@+id/action_search"
+        android:title="Поиск"
+        android:icon="@drawable/ic_search"
+        app:showAsAction="always"
+        app:iconTint="@color/white" />
+
+    <!-- Иконка камеры для сканирования - всегда видна -->
+    <item
+        android:id="@+id/action_scan"
+        android:title="Сканировать"
+        android:icon="@drawable/ic_camera"
+        app:showAsAction="always"
+        app:iconTint="@color/white" />
+
+    <!-- Кнопка информации - в выпадающем меню -->
+    <item
+        android:id="@+id/action_info"
+        android:title="Информация"
+        android:icon="@drawable/ic_info"
+        app:showAsAction="never" />
+
+    <!-- Кнопка выхода - в выпадающем меню -->
+    <item
+        android:id="@+id/action_logout"
+        android:title="Выйти"
+        android:icon="@drawable/ic_logout"
+        app:showAsAction="never" />
+
+</menu>

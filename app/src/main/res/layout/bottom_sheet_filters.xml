@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Фильтры"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:maxHeight="400dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Заводской номер -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Заводской номер"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="4dp" />
+
+            <AutoCompleteTextView
+                android:id="@+id/actvFactoryNumber"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Нажмите для выбора"
+                android:completionThreshold="1"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+            <!-- Серийный номер -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Серийный номер"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <AutoCompleteTextView
+                android:id="@+id/actvSerialNumber"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Нажмите для выбора"
+                android:completionThreshold="1"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+            <!-- Инвентарный номер -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Инвентарный номер"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <AutoCompleteTextView
+                android:id="@+id/actvIdentificationNumber"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Нажмите для выбора"
+                android:completionThreshold="1"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+            <!-- Производитель -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Производитель"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <AutoCompleteTextView
+                android:id="@+id/actvManufacturer"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Нажмите для выбора"
+                android:completionThreshold="1"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+            <!-- Расположение -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Расположение"
+                android:textSize="14sp"
+                android:textColor="@color/gray"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="4dp" />
+
+            <AutoCompleteTextView
+                android:id="@+id/actvLocation"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Нажмите для выбора"
+                android:completionThreshold="1"
+                android:background="@drawable/edit_text_background"
+                android:padding="12dp"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="16dp">
+
+        <Button
+            android:id="@+id/btnClear"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Сбросить"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/red" />
+
+        <Button
+            android:id="@+id/btnApply"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Применить"
+            android:backgroundTint="@color/blue" />
+
+    </LinearLayout>
+
+</LinearLayout>

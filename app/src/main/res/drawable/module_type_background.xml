@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+
+    <!-- Сплошной цвет фона (будет заменен из кода) -->
+    <solid android:color="@color/type_default" />
+
+    <!-- Закругленные углы (увеличили радиус) -->
+    <corners android:radius="20dp" />
+
+    <!-- Тонкая рамка для красоты -->
+    <stroke
+        android:width="0.5dp"
+        android:color="#33000000" />
+
+</shape>

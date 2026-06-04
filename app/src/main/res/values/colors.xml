@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Основные цвета из логотипа -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue">#005080</color>              <!-- Синий -->
+    <color name="dark_blue">#003560</color>          <!-- Темнее для акцентов -->
+    <color name="light_blue">#3380B0</color>         <!-- Светлее для фонов -->
+    <color name="red">#D02030</color>                <!-- Красный -->
+    <color name="dark_red">#A01824</color>           <!-- Темно-красный для акцентов -->
+    <color name="light_red">#FF6B7A</color>           <!-- Светло-красный для фонов -->
+
+    <!-- Серые оттенки (нейтральные) -->
+    <color name="black">#FF000000</color>
+    <color name="gray_dark">#212121</color>          <!-- Темно-серый для текста -->
+    <color name="gray">#757575</color>               <!-- Серый для вторичного текста -->
+    <color name="gray_light">#E0E0E0</color>         <!-- Светло-серый для разделителей -->
+    <color name="background">#FAFAFA</color>         <!-- Светло-серый фон -->
+
+    <!-- Основные цвета приложения (переопределяем) -->
+    <color name="colorPrimary">@color/blue</color>           <!-- #005080 -->
+    <color name="colorPrimaryDark">@color/dark_blue</color>  <!-- #003560 -->
+    <color name="colorAccent">@color/red</color>
+
+    <!-- Текстовые цвета -->
+    <color name="text_primary">@color/gray_dark</color>
+    <color name="text_secondary">@color/gray</color>
+    <color name="text_white">@color/white</color>
+
+    <!-- UI элементы -->
+    <color name="divider_color">@color/gray_light</color>
+    <color name="card_background">@color/white</color>
+    <color name="link_color">@color/blue</color>              <!-- #005080 -->
+    <color name="error_color">@color/red</color>
+
+    <!-- Цвета состояний -->
+    <color name="color_success">#4CAF50</color>
+    <color name="color_warning">@color/red</color>
+    <color name="color_info">@color/blue</color>              <!-- #005080 -->
+    <color name="color_error">@color/red</color>
+
+    <!-- Цвета для статуса поверки -->
+    <color name="verification_expired">@color/red</color>      <!-- Красный для просрочено -->
+    <color name="verification_status">@color/blue</color>      <!-- Синий для актуально -->
+
+    <!-- Цвета для типов модулей  -->
+    <color name="type_sensor">#c10040</color>       <!-- Очень светло-синий -->
+    <color name="type_controller">#c10040</color>     <!-- Очень светло-красный -->
+    <color name="type_converter">#c10040</color>     <!-- Светло-синий -->
+    <color name="type_module_c">#c10040</color>      <!-- Светло-красный -->
+    <color name="type_wsn">#c10040</color>          <!-- Голубой (оттенок синего) -->
+    <color name="type_vibration">#c10040</color>    <!-- Светло-красный -->
+    <color name="type_default">#c10040</color>       <!-- Серо-голубой -->
+    <color name="row_even">#FAFAFA</color>
+    <color name="row_odd">#FFFFFF</color>
+    <color name="border">#E0E0E0</color>
+    <!--
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="green">#FF4CAF50</color>
+    <color name="yellow">#FFFFEB3B</color>
+    <color name="orange">#FFFF9800</color>
+    -->
+</resources>
